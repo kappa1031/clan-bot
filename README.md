@@ -1,4 +1,4 @@
-# Identity V Clan Bot (hat-clan-bot)
+# Identity V Clan Bot
 
 第五人格（Identity V）のクラン運営をサポートするための便利なDiscord Botです。
 クランメンバー同士のコミュニケーションや、試合の募集、スケジューリングなど、クラン活動に役立つ様々な機能を提供します。
@@ -17,5 +17,4 @@
 本BotはHeroku等へのデプロイを前提に構築されていますが、ローカル環境で動かすことも可能です。
 ローカルで動かす場合は、環境変数 `DISCORD_TOKEN` にBotのトークンを設定した上で `python hat-clan-bot.py` を実行してください。
 
----
-*Created as a personal portfolio project to demonstrate Python programming and Discord API integration skills.*
+
