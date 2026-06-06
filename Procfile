@@ -1,0 +1,1 @@
+worker: python hat-clan-bot.py
